@@ -1,0 +1,84 @@
+{
+  "name": "Error Handler",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "c7ea07be-2cf4-4b9c-8643-8757860a8397",
+      "name": "Error Trigger"
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "value": "YOUR_CHANNEL_NAME",
+          "mode": "name"
+        },
+        "text": "=workflow failed: {{ $json.workflow.name }}\nfailed node: {{ $json.execution.lastNodeExecuted || 'unknown' }}\nerror: {{ $json.execution.error.message || 'no message' }}\nexecution link: {{ $json.execution.url || 'not available' }}",
+        "otherOptions": {}
+      },
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.7,
+      "position": [
+        224,
+        0
+      ],
+      "id": "62d6f7f5-85c8-467a-b9ee-eadf6e640933",
+      "name": "Send a message",
+      "webhookId": "5a85a6d7-2ad4-4a47-ba84-80522f6faeff",
+      "credentials": {
+        "slackApi": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "Slack account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "# Error Handler",
+        "height": 80,
+        "width": 256
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        48,
+        -192
+      ],
+      "id": "bb8dc592-8c4d-4711-b5c1-3988c3a36210",
+      "name": "Sticky Note"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "b747ab04-3263-4dbc-9cc7-46bfe0169649",
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "nodeGroups": [],
+  "id": "hbYtyecMUx9NvGLG",
+  "tags": []
+}
