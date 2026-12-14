@@ -29,10 +29,10 @@ Small teams still copy invoice details into spreadsheets by hand, which is slow 
 ## ⭐️Repository structure
 
 ```
-ai-invoice-extractor-n8n/
+AI-invoice-extractor-n8n/
 ├── README.md
 ├── workflows/
-│   ├── invoice-extractor-v4.json
+│   ├── invoice-extractor-final.json
 │   └── error-handler.json
 ├── sample-data/
 │   ├── text-invoices.md
