@@ -2,7 +2,8 @@
 
 An n8n workflow that reads invoices (pasted text or PDF), extracts the key fields with an LLM, validates them, catches duplicates, routes them to Google Sheets, alerts Slack when a human needs to check one, and reports its own failures through a separate error workflow.
 
-> **Demo:** [VIDEO OR GIF LINK HERE]
+<img width="2328" height="898" alt="image" src="https://github.com/user-attachments/assets/f87235ae-fbee-4c50-8e75-cb9c8cbb7571" />
+
 
 ## ⭐️The problem
 
