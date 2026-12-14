@@ -36,11 +36,12 @@ ai-invoice-extractor-n8n/
 │   └── error-handler.json
 ├── sample-data/
 │   ├── text-invoices.md
-│   └── pdfs/
-├── prompts/
-│   └── extraction-prompt.md
+│   └── invoice - pdfs
+├── screenshots/
+│   └── 
 └── docs/
-    └── screenshots/
+    └── extraction-prompt.md
+    └── setup.md
 ```
 
 ## ⭐️Test data and results
@@ -58,7 +59,7 @@ All data is synthetic. Sample invoices are in `sample-data/`.
 | Scanned PDF with no text layer | Needs review: No readable text found |
 | No file attached to the PDF webhook | Workflow fails, Error Handler sends a Slack alert |
 
-**Extraction accuracy:** [X] of [Y] test invoices were extracted correctly (fields: supplier, invoice number, date, subtotal, VAT, total, currency). [One sentence about the kinds of invoices tested and any failure patterns.]
+**Extraction accuracy:** Accuracy test in progress...
 
 ## ⭐️Design decisions
 
