@@ -42,7 +42,6 @@ AI-invoice-extractor-n8n/
 │   └── Screenshot-aiInvoiceExtractor.png
 |   └── Screenshot-errorHandler.png
 └── docs/
-    └── extraction-prompt.md
     └── setup.md
 ```
 
