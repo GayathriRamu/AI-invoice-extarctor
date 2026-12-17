@@ -60,7 +60,6 @@ All data is synthetic. Sample invoices are in `sample-data/`.
 | Scanned PDF with no text layer | Needs review: No readable text found |
 | No file attached to the PDF webhook | Workflow fails, Error Handler sends a Slack alert |
 
-**Extraction accuracy:** Accuracy test in progress...
 
 ## ⭐️Design decisions
 
