@@ -31,6 +31,7 @@ Small teams still copy invoice details into spreadsheets by hand, which is slow 
 ```
 AI-invoice-extractor-n8n/
 ├── README.md
+├── LICENSE
 ├── workflows/
 │   ├── invoice-extractor-final.json
 │   └── error-handler.json
@@ -38,7 +39,8 @@ AI-invoice-extractor-n8n/
 │   ├── text-invoices.md
 │   └── invoice - pdfs
 ├── screenshots/
-│   └── 
+│   └── Screenshot-aiInvoiceExtractor.png
+|   └── Screenshot-errorHandler.png
 └── docs/
     └── extraction-prompt.md
     └── setup.md
@@ -79,6 +81,9 @@ All data is synthetic. Sample invoices are in `sample-data/`.
 - Tested only with synthetic invoices; accuracy has not been measured at scale
 - Google OAuth in Testing mode needs reconnecting about every 7 days
 
+## ⭐️Testing
+
+I tested the workflow with 20 synthetic invoices covering clean, messy, wrong-maths and missing-field cases. All 20 were routed correctly (processed or needs review), invoice numbers were extracted correctly on all 13 processed invoices, and every review case carried the right reason. The invoices are fake edge cases, so this is not a claim about accuracy on real-world invoices.
 
 ## ⭐️Security and privacy
 
